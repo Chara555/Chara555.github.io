@@ -21,8 +21,7 @@ banner:
     icon: ri:arrow-down-s-line
 
 notice:
-  enable: true
-  content: '<strong>战争即和平，自由即奴役，无知即力量。</strong><br>欢迎来到我的博客'
+  enable: false
 
 avatar:
   enable: true
