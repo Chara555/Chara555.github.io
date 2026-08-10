@@ -12,6 +12,7 @@ test('site is a Hexo blog using the Yun theme', () => {
 
   assert.match(packageJson.dependencies.hexo, /^\^?8\./)
   assert.ok(packageJson.dependencies['hexo-theme-yun'])
+  assert.match(packageJson.hexo.version, /^8\./)
   assert.match(siteConfig, /^title:\s*Chara$/m)
   assert.match(siteConfig, /^author:\s*Chara$/m)
   assert.match(siteConfig, /^language:\s*zh-CN$/m)
