@@ -30,9 +30,9 @@ test('avatar and Cognibase Maple Mono font assets are bundled locally', () => {
   const customCss = read('source/css/custom.css')
   const requiredAssets = [
     'source/images/avatar.jpg',
-    'source/fonts/maple-mono-cn/MapleMono-NF-CN-Regular.ttf',
-    'source/fonts/maple-mono-cn/MapleMono-NF-CN-Medium.ttf',
-    'source/fonts/maple-mono-cn/MapleMono-NF-CN-SemiBold.ttf',
+    'source/fonts/maple-mono-cn/MapleMono-NF-CN-Regular.woff2',
+    'source/fonts/maple-mono-cn/MapleMono-NF-CN-Medium.woff2',
+    'source/fonts/maple-mono-cn/MapleMono-NF-CN-SemiBold.woff2',
   ]
 
   for (const asset of requiredAssets) {
@@ -40,7 +40,7 @@ test('avatar and Cognibase Maple Mono font assets are bundled locally', () => {
   }
 
   assert.match(customCss, /font-family:\s*["']Cognibase Maple Mono["']/)
-  assert.match(customCss, /MapleMono-NF-CN-Regular\.ttf/)
+  assert.match(customCss, /MapleMono-NF-CN-Regular\.woff2/)
   assert.match(customCss, /\.markdown-body/)
 })
 
