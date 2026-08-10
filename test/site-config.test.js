@@ -44,7 +44,7 @@ test('the first article is published with Hexo front matter', () => {
   const post = read('source/_posts/关于考研考公与就业的一次选择.md')
 
   assert.match(post, /^---\r?\n/)
-  assert.match(post, /^title:\s*关于考研、考公与就业的一次选择$/m)
+  assert.match(post, /^title:\s*第一篇博客--关于考研、考公与就业的一次选择$/m)
   assert.match(post, /^date:\s*2025-08-12$/m)
   assert.match(post, /^updated:\s*2026-08-10$/m)
   assert.match(post, /今天写这篇“博客”呢/)
