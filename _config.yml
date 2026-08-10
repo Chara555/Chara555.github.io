@@ -1,0 +1,51 @@
+title: Chara
+subtitle: 欢迎来到我的博客
+description: 战争即和平，自由即奴役，无知即力量。
+keywords:
+  - 个人博客
+  - 思考
+  - 技术
+author: Chara
+language: zh-CN
+timezone: Asia/Shanghai
+
+url: https://example.com
+root: /
+permalink: :year/:month/:day/:title/
+permalink_defaults:
+pretty_urls:
+  trailing_index: true
+  trailing_html: true
+
+source_dir: source
+public_dir: public
+tag_dir: tags
+archive_dir: archives
+category_dir: categories
+code_dir: downloads/code
+i18n_dir: :lang
+skip_render:
+
+new_post_name: :title.md
+default_layout: post
+titlecase: false
+external_link:
+  enable: true
+  field: site
+  exclude: ''
+filename_case: 0
+render_drafts: false
+post_asset_folder: false
+relative_link: false
+future: true
+syntax_highlighter: highlight.js
+
+index_generator:
+  path: ''
+  per_page: 10
+  order_by: -date
+
+per_page: 10
+pagination_dir: page
+
+theme: yun

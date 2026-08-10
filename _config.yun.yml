@@ -1,0 +1,81 @@
+colors:
+  primary: '#6f78a8'
+  bg: '#f7f8fc'
+  selection_bg: '#a7add0'
+
+head:
+  css:
+    custom: /css/custom.css
+
+mode: auto
+
+banner:
+  enable: true
+  title: Chara
+  border: true
+  cloud:
+    enable: true
+    color: white
+  go_down:
+    enable: true
+    icon: ri:arrow-down-s-line
+
+notice:
+  enable: true
+  content: '<strong>战争即和平，自由即奴役，无知即力量。</strong><br>欢迎来到我的博客'
+
+avatar:
+  enable: true
+  url: /images/avatar.jpg
+  rounded: true
+  opacity: 1
+  mickey_mouse: false
+  status:
+    enable: false
+
+post_card:
+  opacity: 0.96
+
+post_meta:
+  item_text: false
+  created_at: true
+  updated_at: true
+  categories: true
+  tags: true
+
+toc:
+  list_number: false
+  max_depth: 4
+  min_depth: 2
+  collapse: false
+
+fireworks:
+  enable: false
+
+scrollreveal:
+  enable: true
+  targets:
+    - .post-card
+    - .markdown-body img
+
+cursor:
+  enable: false
+
+say:
+  enable: false
+  hitokoto:
+    enable: false
+
+footer:
+  since: 2026
+  icon:
+    name: ri:cloud-line
+    animated: true
+    color: '#6f78a8'
+  powered:
+    enable: true
+  live_time:
+    enable: true
+    prefix: 本博客已运行
+    suffix: 感谢你的阅读
+    start_time: '2026-08-10T00:00:00'

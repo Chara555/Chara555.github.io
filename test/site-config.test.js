@@ -26,21 +26,13 @@ test('Yun presents the requested identity and two-line welcome', () => {
   assert.match(yunConfig, /<strong>战争即和平，自由即奴役，无知即力量。<\/strong><br>欢迎来到我的博客/)
 })
 
-test('avatar and Cognibase Maple Mono font assets are bundled locally', () => {
+test('avatar is bundled locally and Yun keeps its default font stack', () => {
   const customCss = read('source/css/custom.css')
-  const requiredAssets = [
-    'source/images/avatar.jpg',
-    'source/fonts/maple-mono-cn/MapleMono-NF-CN-Regular.woff2',
-    'source/fonts/maple-mono-cn/MapleMono-NF-CN-Medium.woff2',
-    'source/fonts/maple-mono-cn/MapleMono-NF-CN-SemiBold.woff2',
-  ]
+  const avatar = path.join(root, 'source/images/avatar.jpg')
 
-  for (const asset of requiredAssets) {
-    assert.ok(fs.statSync(path.join(root, asset)).size > 0, `${asset} must not be empty`)
-  }
-
-  assert.match(customCss, /font-family:\s*["']Cognibase Maple Mono["']/)
-  assert.match(customCss, /MapleMono-NF-CN-Regular\.woff2/)
+  assert.ok(fs.statSync(avatar).size > 0, 'avatar must not be empty')
+  assert.doesNotMatch(customCss, /@font-face/)
+  assert.doesNotMatch(customCss, /font-family/)
   assert.match(customCss, /\.markdown-body/)
 })
 
