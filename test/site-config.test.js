@@ -20,11 +20,14 @@ test('site is a Hexo blog using the Yun theme', () => {
 })
 
 test('Yun presents the requested identity and two-line welcome', () => {
+  const siteConfig = read('_config.yml')
   const yunConfig = read('_config.yun.yml')
 
   assert.match(yunConfig, /^\s*title:\s*Chara$/m)
   assert.match(yunConfig, /^\s*url:\s*\/images\/avatar\.jpg$/m)
-  assert.match(yunConfig, /<strong>战争即和平，自由即奴役，无知即力量。<\/strong><br>欢迎来到我的博客/)
+  assert.match(siteConfig, /^subtitle:\s*战争即和平，自由即奴役，无知即力量。$/m)
+  assert.match(siteConfig, /^description:\s*欢迎来到我的博客$/m)
+  assert.match(yunConfig, /notice:\r?\n\s+enable:\s*false/)
 })
 
 test('avatar is bundled locally and Yun keeps its default font stack', () => {
