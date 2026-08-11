@@ -9,7 +9,7 @@ author: Chara
 language: zh-CN
 timezone: Asia/Shanghai
 
-url: https://example.com
+url: https://chara555.github.io
 root: /
 permalink: :year/:month/:day/:title/
 permalink_defaults:
