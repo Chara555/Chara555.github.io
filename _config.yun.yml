@@ -15,10 +15,13 @@ banner:
   border: true
   cloud:
     enable: true
-    color: white
+    color: '#ffffff'
   go_down:
     enable: true
     icon: ri:arrow-down-s-line
+
+bg_image:
+  enable: false
 
 notice:
   enable: false
