@@ -81,3 +81,9 @@ footer:
     prefix: 本博客已运行
     suffix: 感谢你的阅读
     start_time: '2026-08-10T00:00:00'
+
+busuanzi:
+  enable: true
+  site_uv: true
+  site_pv: true
+  page_pv: true
